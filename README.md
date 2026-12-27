@@ -7,8 +7,6 @@ Exercises and a course in [Red](https://www.red-lang.org/).
 Tooling:
 
 * [Test Runner](https://github.com/exercism/red-test-runner)
-* [Analyzer](https://github.com/exercism/red-analyzer) (not ready)
-* [Representer](https://github.com/exercism/red-representer) (not ready)
 
 ## Contributing
 
